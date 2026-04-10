@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.navbar{
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+
+#home{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('../img/img_fondo.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+#home h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+#home p{
+    font-size: 1.2rem;
+}
+
+section{
+    padding: 60px 0;
+}
+
+h2{
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.card{
+    transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+
+ul{
+    padding-left: 20px;
+}
+
+#galeria img{
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+#galeria img:hover{
+    transform: scale(1.05);
+}
+
+form{
+    max-width: 500px;
+    margin: auto;
+}
+
+
+button{
+    width: 100%;
+}
+
+
+footer{
+    font-size: 14px;
+}
+
+
+@media(max-width: 768px){
+    #home h1{
+        font-size: 2.2rem;
+    }
+
+    #home p{
+        font-size: 1rem;
+    }
+}
+
+@media(max-width: 576px){
+    section{
+        padding: 40px 10px;
+    }
+
+    #home{
+        text-align: center;
+        padding: 20px;
+    }
+}
+h2{
+    color: #6c63ff;
+}
+
+.btn-dark{
+    background-color: #6c63ff;
+    border: none;
+}
+
+.btn-dark:hover{
+    background-color: #574fd6;
+}
+
+
+.navbar{
+    background: linear-gradient(to right, #141e30, #243b55);
+}
+
+
+.bg-light{
+    background-color: #f4f6ff !important;
+}
+
+ 
+h1, h4{
+    color: #ffffff;
+}
+h5{
+    font-weight: bold;
+    color: #222;
+}
